@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#1b1430">
+<title>Fernhollow Test Range</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="testrange/range.css">
+</head>
+<body>
+<canvas id="game" aria-label="Fernhollow game world"></canvas>
+
+<div id="hud" class="hidden">
+  <div id="clock">
+    <div class="god hidden" id="god"></div>
+    <div class="date" id="clock-date"></div>
+    <div class="row"><span id="clock-time"></span><span id="gold"></span></div>
+    <div class="bar-l"><span title="Energy">⚡</span><div class="bar"><i id="en-bar"></i></div></div>
+    <div class="bar-l"><span title="Health">♥</span><div class="bar hp"><i id="hp-bar"></i></div></div>
+    <div class="bar-l"><span title="Stamina">»</span><div class="bar sta"><i id="sta-bar"></i></div></div>
+    <div class="bar-l hidden" id="mana-row"><span title="Mana">✦</span><div class="bar mana"><i id="mana-bar"></i></div></div>
+    <div class="bar-l lvl"><b id="lv">Lv 1</b><div class="bar xp"><i id="xp-bar"></i></div></div>
+    <div class="task" id="task"></div>
+  </div>
+  <button id="btn-pause" aria-label="Pause">❚❚</button>
+  <div id="toasts"></div>
+  <div id="itemname"></div>
+  <div id="hotbar"></div>
+  <div id="hint"></div>
+  <div id="dhud" class="hidden"><canvas id="dmap" class="px"></canvas><div id="dcount"></div></div>
+  <div id="bossbar" class="hidden"><b id="bossname"></b><div class="bar boss"><i id="boss-hp"></i></div></div>
+  <div id="banner"><b id="banner-t"></b><span id="banner-s"></span></div>
+</div>
+
+<div id="touch">
+  <div id="stick-zone"><div id="stick-base"><div id="stick-knob"></div></div></div>
+  <div id="tbtns">
+    <button class="tbtn" id="tb-use" aria-label="Use item"><img id="tb-use-icon" class="px" alt=""><span>Use</span></button>
+    <button class="tbtn" id="tb-atk" aria-label="Attack"><img id="tb-atk-icon" class="px" alt=""><span>Attack</span></button>
+    <button class="tbtn" id="tb-act" aria-label="Interact"><span class="hand">✋</span><span id="tb-act-label">Act</span></button>
+    <button class="tbtn" id="tb-roll" aria-label="Dive roll"><span class="big">↻</span><span>Roll</span></button>
+    <button class="tbtn" id="tb-block" aria-label="Block"><span class="big">⛨</span><span>Block</span></button>
+    <button class="tbtn" id="tb-bomb" aria-label="Bomb"><span class="big">●</span><span>Bomb</span></button>
+    <button class="tbtn hidden" id="tb-cast" aria-label="Cast spell"><span class="big">✦</span><span>Cast</span></button>
+  </div>
+  <div id="ttop">
+    <button class="tbtn sq" id="tb-bag" aria-label="Inventory">Bag</button>
+    <button class="tbtn sq" id="tb-map" aria-label="Map">Map</button>
+    <button class="tbtn sq zb" id="tb-zout" aria-label="Zoom out">－</button>
+    <button class="tbtn sq zb" id="tb-zin" aria-label="Zoom in">＋</button>
+  </div>
+</div>
+
+<div id="screens"></div>
+<div id="fade"></div>
+
+<script src="js/util.js"></script>
+<script src="js/data.js"></script>
+<script src="js/progression.js"></script>
+<script src="js/sprites.js"></script>
+<script src="assets/sprites.js"></script>
+<script src="js/assets.js"></script>
+<script src="js/world.js"></script>
+<script src="js/cells.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/input.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/game.js"></script>
+<script src="js/critters.js"></script>
+<script src="js/dungeon.js"></script>
+<script src="js/realm.js"></script>
+<script src="js/interiors.js"></script>
+<script src="js/witch.js"></script>
+<script src="js/magic.js"></script>
+<!-- The test range: the whole game, started in an arena instead of at the title screen -->
+<script>window.TEST_RANGE = true;</script>
+<script src="testrange/clutter-art.js"></script>
+<script src="testrange/range.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
